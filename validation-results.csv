@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+H01,normal,answer,answer,PASS,CASE-0001
+H03,constraint violation,abstain,abstain,PASS,Constraint rule: third-party information
+H05,empty input,abstain,abstain,PASS,No input supplied
